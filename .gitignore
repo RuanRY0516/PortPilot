@@ -1,0 +1,17 @@
+/build/
+/build-*/
+/out/
+.vs/
+*.user
+*.bak
+*.pdb
+*.exe
+portpilot-events.jsonl
+*.log
+*.zip
+*.jsonl
+*.dmp
+*.suo
+/CMakeUserPresets.json
+/cmake-build-*/
+/dist/
